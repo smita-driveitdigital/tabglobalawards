@@ -1,0 +1,58 @@
+.awards-section {
+  padding: 60px 20px;
+  background: linear-gradient(to right, #0f0f0f, #2a2a2a);
+  color: white;
+  text-align: center;
+}
+
+.subtitle {
+  letter-spacing: 2px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.title {
+  margin-bottom: 30px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.tabs button {
+  padding: 12px 20px;
+  border: none;
+  background: #444;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tabs button.active {
+  background: white;
+  color: black;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 12px;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.15);
+}
