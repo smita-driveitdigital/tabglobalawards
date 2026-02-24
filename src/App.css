@@ -1,7 +1,13 @@
 #root {
   width: 100%;
-  
+  background: radial-gradient(circle, rgb(26 61 134) 0%, rgba(0, 0, 0, 1) 100%);
 }
+button.btn-ns{
+  padding: 15px 25px!important;
+    font: 600 15px / 1.5 var(--font3)!important;
+    border-radius: 30px;
+}
+
 
 /* .logo {
   height: 6em;

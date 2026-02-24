@@ -1,0 +1,37 @@
+.awards-section {
+    padding: 60px 20px;
+    color: #000;
+    text-align: center;
+}
+.all-awards {
+    padding-top: 30px;
+}
+
+.awards-card{
+    transition: all 0.3s ease;
+    border-radius: 32px;
+    border: 1px solid rgb(93 115 159);
+    background: #08132a;
+    padding: 30px;
+    text-align: left;
+    position: relative;
+}
+.awards-card:hover{
+    border-color: #716eff;
+}
+
+.awards-header h3{
+    font: 500 24px / 1.5 var(--font3);
+    text-align: left;
+    color: #fff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.24);
+    min-height: 130px;
+    padding: 0 0 20px;
+    margin-bottom: 20px;
+}
+
+.awards-card ul li{
+    font: 500 16px / 1.5 var(--font3);
+    color: rgba(255, 255, 255, 0.75);
+    margin-bottom: 10px;
+}
