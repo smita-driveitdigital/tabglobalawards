@@ -1,0 +1,172 @@
+/* SECTION HEADER */
+.section-header {
+  margin: 60px 0 0px;
+}
+
+.section-eyebrow {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--themeColor);
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.section-eyebrow-line {
+  width: 40px;
+  height: 1px;
+  background: var(--themeColor);
+  margin: 0 10px;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 600;
+  font-family: var(--font2);
+}
+
+.section-title em {
+  font-style: italic;
+  color: var(--themeColor);
+}
+
+/* SECTION BG */
+.awards-section {
+  padding-bottom: 60px;
+}
+
+/* CARD */
+.award-card {
+  background: #f8f8f8;
+  padding: 25px;
+  height: 100%;
+  position: relative;
+  border: 1px solid #0a58ca42;
+  border-top: 0px;
+  text-align: left;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.award-card:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--themeColor);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s;
+}
+
+.award-card:hover::before {
+  transform: scaleX(1);
+}
+
+.award-card:hover {
+  transform: translateY(-5px);
+}
+
+/* NUMBER */
+.award-number {
+  font-size: 65px;
+  font-weight: 700;
+  color: #0a58ca42;
+  margin-bottom: 10px;
+  font-family: var(--font2);
+  position: absolute;
+  top: 0px;
+  right: 35px;
+}
+
+.cat-icon {
+  width: 70px;
+  height: 70px;
+  border: 1px solid #ddd;
+  display: flex;
+  padding: 10px;
+  align-items: center;
+  background: #edeff1;
+  border-radius: 14px;
+  justify-content: center;
+  margin-bottom: 1.4rem;
+  color: var(--themeColor);
+}
+
+.cat-icon img {
+  width: 100%;
+  height: 100%;
+}
+
+/* TITLE */
+.award-card-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-family: var(--font2);
+}
+
+/* LIST */
+.award-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.award-list li a {
+  font-size: 14px;
+  font-family: var(--font1);
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+  padding-left: 15px;
+  color: #000;
+  display: inline-block;
+  width: 100%;
+  text-decoration: none;
+  transition: .5s;
+}
+
+.award-list li:hover a {
+  transform: translatex(5px);
+}
+
+.award-list li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translatey(-50%);
+  color: var(--themeColor);
+  font-size: 20px !important;
+}
+
+.country-list {
+  text-decoration: none;
+  color: #000;
+}
+
+/* FOOTER */
+.award-card-footer a {
+  display: inline-block;
+  margin-top: 20px;
+  font: 600 14px / 1.5 var(--font1);
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--themeColor);
+  cursor: pointer;
+}
+
+.award-card .mega-links:hover {
+  background-color: #bbcfec;
+}
+
+.award-card-footer a svg {
+  transition: .5s;
+}
+
+.award-card-footer:hover svg {
+  transform: translatex(5px);
+}

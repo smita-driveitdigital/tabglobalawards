@@ -1,0 +1,36 @@
+.publication-section{
+    padding: 80px 40px;    
+}
+.pub-title{
+    font: 900 40px/ 1.45 var(--font2);
+    color: #000;
+    margin-bottom: 20px;
+}
+.pub-text{
+    font: 400 15px / 1.75 var(--font1);
+    color: #777;
+    margin-bottom: 30px;
+}
+.link-btn{
+    font: 500 15px / 1.2 var(--font1);
+    color: #fff;
+    text-decoration: none;
+    background: var(--themeColor);
+    padding: 14px 32px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+}
+.publication-img img{
+    background: #fff;
+    padding: 20px;
+    box-shadow: 20px 20px 0 var(--themeColor);
+    max-width: 340px;
+    margin: 0 auto;
+}

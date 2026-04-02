@@ -1,6 +1,7 @@
 #root {
   width: 100%;
-  background: radial-gradient(circle, rgb(26 61 134) 0%, rgba(0, 0, 0, 1) 100%);
+  /* background: radial-gradient(circle, rgb(26 61 134) 0%, rgba(0, 0, 0, 1) 100%); */
+  background-color: #e9ecef;
 }
 button.btn-ns{
   padding: 15px 25px!important;

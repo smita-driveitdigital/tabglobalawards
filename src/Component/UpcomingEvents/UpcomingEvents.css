@@ -1,0 +1,82 @@
+.events-section {
+    background: #f4f5ff;
+    color: #fff;
+    padding: 80px 40px;
+    font-family: "Georgia", serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.subtitle {
+    color: var(--themeColor);
+    font: 600 16px / 1.5 var(--font2);
+    margin-bottom: 0px;
+    opacity: 1;
+}
+
+.title {
+    font: 800 48px / 1.5 var(--font2);
+    margin-bottom: 40px;
+    color: #000;
+}
+
+.events-section .section-eyebrow-line {
+    background: var(--themeColor);
+    width: 50px;
+    margin: 0 10px 0 0;
+}
+
+.title span {
+    color: var(--themeColor3);
+    font-style: italic;
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.event-card {
+    border: 1px solid rgba(200, 167, 93, 0.2);
+    padding: 20px;
+    background: #fff;
+    transition: 0.3s ease;
+}
+
+.event-card:hover {
+    border-color: #777;
+    transform: translateY(-5px);
+}
+
+.event-month {
+    color: var(--themeColor);
+    font: 700 13px / 1.5 var(--font1);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.event-title {
+    font: 900 18px / 1.5 var(--font2);
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.event-start {
+    color: #4a4a4a;
+    font: 700 13px / 1.5 var(--font1);
+    margin-bottom: 15px;
+}
+
+.event-tag {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 11px;
+    font-family: var(--font1);
+    background: var(--themeColor);
+    color: #fff;
+    text-transform: uppercase;
+}
